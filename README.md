@@ -1,14 +1,13 @@
-[![Yogesh Singh · CS & IT student in Kolkata · Open Galaxy Collision](assets/spirals.svg)](https://stfuyogesh.github.io/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/)
+[![Yogesh Singh · CS & IT student in Kolkata · Open Galaxy Collision](assets/horizon-cover.svg)](https://stfuyogesh.github.io/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/)
 
-I'm Yogesh, a CS & IT student in Kolkata. I like taking an algorithm apart, building it myself, and seeing where it slows down. Lately I've been comparing how different optimization algorithms perform when they all get the same number of guesses.
+I'm a CS & IT student in Kolkata. I build simulations and test optimization algorithms. My current question is simple. **If every algorithm gets the same number of guesses, which one gets closest?**
 
-**[Fly through two galaxies ↗](https://stfuyogesh.github.io/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/)**　 ·　 **[Play three rounds](#arcade)**　 ·　 **[See the code](#projects)**
+### Arcade
 
-## Arcade
+Open a cover to play. One point per correct first guess.
 
-Three rounds. Give yourself one point for each correct first guess.
-
-## 01　/　Orbit shuffle
+<details>
+<summary><img src="assets/orbit-cover.svg" width="92%" alt="Play Orbit Shuffle"></summary>
 
 Follow the star with the **orange ring**. It starts over B. Once the ring disappears, keep your eye on that star until all three stop. Where did it land? The round restarts every 14 seconds.
 
@@ -38,7 +37,10 @@ Close. Your star leaves C on the sixth swap.
 
 </details>
 
-## 02　/　Beat the qubit
+</details>
+
+<details>
+<summary><img src="assets/phase-cover.svg" width="92%" alt="Play Beat the Qubit"></summary>
 
 One qubit starts in **|0⟩**. It passes through three gates, then you measure it. What happens?
 
@@ -66,7 +68,10 @@ You'd get those odds if you measured immediately after Z. The final H makes the 
 
 </details>
 
-## 03　/　Split the galaxy
+</details>
+
+<details>
+<summary><img src="assets/maxcut-cover.svg" width="92%" alt="Play Split the Galaxy"></summary>
 
 Four planets share five routes. Split the planets into two teams. You score the weight of every route that crosses between teams. **Can you get 14 points?**
 
@@ -90,33 +95,31 @@ Four planets share five routes. Split the planets into two teams. You score the 
 
 </details>
 
-**Your score**　 0/3 · Space debris　 /　 1/3 · Cadet　 /　 2/3 · Pilot　 /　 3/3 · Mission commander
+</details>
 
-## Projects
+<details>
+<summary>Check your rank</summary>
 
-### How do you make 4,000 stars run in a browser?
+**0** · Space debris　 **1** · Cadet　 **2** · Pilot　 **3** · Mission commander
 
-In **Galaxy Collision**, I used Barnes–Hut to approximate the pull of a distant group of stars as a single gravitational force. That saves the browser from calculating every pair of stars individually.
+</details>
 
-**[Launch the simulation ↗](https://stfuyogesh.github.io/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/)** &nbsp; · &nbsp; [Read the JavaScript](https://github.com/Stfuyogesh/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/blob/main/script.js)
+### Behind the code
 
-> Try turning on **Show tree boxes** to see how the simulation divides up space. Then switch on **Brute force** at the same star count and watch what happens to the frame rate.
+**[Galaxy Collision ↗](https://stfuyogesh.github.io/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/)**　[JavaScript](https://github.com/Stfuyogesh/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/blob/main/script.js)  
+How do you simulate 4,000 stars in a browser? Switch between Barnes–Hut and **Brute force** and watch the frame rate.
 
-### Other experiments
+**[Tiny Shakespeare GPT](https://github.com/Stfuyogesh/Tiny-Shakshphere-Gpt/blob/main/model.py)**　`PyTorch`  
+I built the attention heads from scratch to see how a model learns Shakespeare one character at a time.
 
-**[Tiny Shakespeare GPT](https://github.com/Stfuyogesh/Tiny-Shakshphere-Gpt/blob/main/model.py)** &nbsp; · &nbsp; Python / PyTorch  
-I wrote the attention heads and transformer blocks by hand, then trained the model to predict Shakespeare one character at a time. Start with `class Head` in `model.py`.
+**[AeroSentinel](https://github.com/Stfuyogesh/Aerosentinel)**　`GPS`  
+A prototype that uses space weather data to flag potential GPS problems before a drone flight.
 
-**[AeroSentinel](https://github.com/Stfuyogesh/Aerosentinel)** &nbsp; · &nbsp; Space weather / GPS  
-A prototype that turns space weather data into a preflight GPS risk estimate for drone crews in India.
+[Email me](mailto:yogeshjhd@gmail.com)　 ·　 [Suggest an experiment](https://github.com/Stfuyogesh/Stfuyogesh/issues/new?title=Experiment%20idea)　 ·　 [I'm bored](https://github.com/Stfuyogesh/LETJESUSDECIDE)
 
 ---
 
-I also play chess, follow Formula 1, and once built [a website to decide what to do when I'm bored](https://github.com/Stfuyogesh/LETJESUSDECIDE). Apparently the answer was to build a website.
-
-[Email me](mailto:yogeshjhd@gmail.com) &nbsp; · &nbsp; [Suggest an experiment](https://github.com/Stfuyogesh/Stfuyogesh/issues/new?title=Experiment%20idea)
-
-### Daily transmission
+**Daily transmission**
 
 <!-- daily -->
 > *“A galaxy is a lot of small decisions about where to fall.”*
