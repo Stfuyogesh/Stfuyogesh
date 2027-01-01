@@ -1,50 +1,52 @@
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/folio/void-still.svg"><img width="100%" src="assets/folio/void.svg" alt="Yogesh Singh · Optimization and machine learning"></picture>
 
-I’m a second-year Computer Science and IT student at Netaji Subhash Engineering College in Kolkata. I study how optimization algorithms behave when computation is limited and measurements are noisy.
+<img src="assets/folio/nsec.svg" height="26" alt="NSEC KOLKATA"> &nbsp; **CS & IT** · Year 2
 
-> **Contact me** · [Compose in Gmail ↗](https://mail.google.com/mail/?view=cm&fs=1&to=yogeshjhd%40gmail.com)  
-> [yogeshjhd@gmail.com](mailto:yogeshjhd@gmail.com)
+I study how optimization algorithms handle noisy measurements under a fixed computational budget. I also build interactive simulations and train small language models.
 
-[Repositories](https://github.com/Stfuyogesh?tab=repositories) · [Research](#research) · [Toolkit](#technical-toolkit)
+<img src="assets/folio/letter-mark.svg" width="16" height="16" alt=""> **Contact me** · [yogeshjhd@gmail.com](mailto:yogeshjhd@gmail.com) · [Compose in Gmail ↗](https://mail.google.com/mail/?view=cm&fs=1&to=yogeshjhd%40gmail.com)
 
-## Selected work
+[Work](#work) · [Research](#research) · [Toolkit](#toolkit) · [Repositories ↗](https://github.com/Stfuyogesh?tab=repositories)
+
+<a name="work"></a>
+## <img src="assets/folio/layers-mark.svg" width="21" height="21" alt=""> Selected work
 
 <p>
 <a href="https://stfuyogesh.github.io/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/folio/collision.jpg"><img src="assets/folio/collision.webp" width="49%" alt="Two simulated galaxies making their first pass. Open the simulation."></picture></a>
 <a href="https://github.com/Stfuyogesh/Tiny-Shakshphere-Gpt/blob/main/model.py"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/folio/mask-still.svg"><img src="assets/folio/mask.svg" width="49%" alt="How a causal mask restricts attention to the current prefix. Open the implementation."></picture></a>
 </p>
 
-**Galaxy Collision**　·　JavaScript  
-I simulated 4,000 stars using Barnes–Hut. Switch to brute force in the browser to see how grouping distant stars changes the frame rate.
+**Galaxy Collision**　·　`JavaScript`  
+I used the Barnes–Hut algorithm to simulate 4,000 stars. Switch to brute force in the demo to see how grouping distant stars affects the frame rate.
 
-[Open simulation ↗](https://stfuyogesh.github.io/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/)　·　[Video · 6s](https://github.com/Stfuyogesh/Stfuyogesh/raw/refs/heads/main/assets/folio/collision.mp4)　·　[Source](https://github.com/Stfuyogesh/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation)
+[Open simulation ↗](https://stfuyogesh.github.io/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/)　·　<img src="assets/folio/play-mark.svg" width="15" height="15" alt=""> [Watch · 6s](https://github.com/Stfuyogesh/Stfuyogesh/raw/refs/heads/main/assets/folio/collision.mp4)　·　[Source](https://github.com/Stfuyogesh/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation)
 
-**Tiny Shakespeare GPT**　·　PyTorch  
-I built a character-level transformer from scratch. The animation illustrates causal attention. To predict the next character, the model can only see the current character and the ones before it.
+**Tiny Shakespeare GPT**　·　`PyTorch`  
+I built a character-level transformer from scratch. The animation shows how a causal mask hides future characters while the model predicts the next one.
 
-[Attention video · 8s](https://github.com/Stfuyogesh/Stfuyogesh/raw/refs/heads/main/assets/folio/attention.mp4)　·　[Model](https://github.com/Stfuyogesh/Tiny-Shakshphere-Gpt/blob/main/model.py)　·　[Tests](https://github.com/Stfuyogesh/Tiny-Shakshphere-Gpt/blob/main/test_model.py)
+<img src="assets/folio/play-mark.svg" width="15" height="15" alt=""> [Watch · 8s](https://github.com/Stfuyogesh/Stfuyogesh/raw/refs/heads/main/assets/folio/attention.mp4)　·　[Model](https://github.com/Stfuyogesh/Tiny-Shakshphere-Gpt/blob/main/model.py)　·　[Tests](https://github.com/Stfuyogesh/Tiny-Shakshphere-Gpt/blob/main/test_model.py)
 
-## Research
+<a name="research"></a>
+## <img src="assets/folio/orbit-mark.svg" width="21" height="21" alt=""> Research
 
 **How reliably can an optimizer find a good solution within a fixed budget?**
 
-I compare swarm algorithms on 23 benchmark functions. Each method gets 15,000 evaluations per run. I repeat the comparisons across 30 random seeds to see how sensitive each method is to its starting conditions.
+I compare swarm algorithms on **23 benchmark functions** with **15,000 evaluations** per run. I repeat each comparison across **30 random seeds** to measure how much the starting conditions affect the result.
 
-**Weighted MaxCut**　·　Quantum simulation
+**Weighted MaxCut**　·　`Quantum simulation`
 
 ![The optimizer proposes four angles, an eight-qubit circuit runs for 256 shots, and the mean cut weight becomes the score.](assets/folio/evaluation.svg)
 
-The goal is to split a graph into two groups so the edges between them carry as much weight as possible. Even with the same four angles, the estimated score varies. I’m studying how optimizers handle that uncertainty.
+The goal is to split a graph into two groups and maximize the total weight of the edges between them. Even when the four circuit angles stay fixed, the estimated score varies. I’m studying how well optimizers distinguish genuine improvements from that noise.
 
-## Other projects
+## <img src="assets/folio/folder-mark.svg" width="21" height="21" alt=""> Other projects
 
-**[AeroSentinel](https://github.com/Stfuyogesh/Aerosentinel)**  
-A prototype that uses space weather data to estimate the risk of GPS interference before drone flights in India.
+**[AeroSentinel](https://github.com/Stfuyogesh/Aerosentinel)** uses space weather data to estimate the risk of GPS interference before drone flights in India.
 
-**[Let Jesus Decide](https://github.com/Stfuyogesh/LETJESUSDECIDE)**  
-A Flask app for timed speaking practice. Users research a topic, submit a recording or a written pitch, and receive feedback on clarity and accuracy.
+**[Let Jesus Decide](https://github.com/Stfuyogesh/LETJESUSDECIDE)** is a Flask app for timed speaking practice. It gives feedback on the clarity and accuracy of written or recorded pitches.
 
-## Technical toolkit
+<a name="toolkit"></a>
+## <img src="assets/folio/tools-mark.svg" width="21" height="21" alt=""> Technical toolkit
 
 **Languages**  
 <kbd><img src="assets/marks/python.svg" width="19" height="19" alt="">&nbsp;Python </kbd> <kbd><img src="assets/marks/cpp.svg" width="19" height="19" alt="">&nbsp;C++ </kbd> <kbd><img src="assets/marks/javascript.svg" width="19" height="19" alt="">&nbsp;JavaScript </kbd> <kbd><img src="assets/marks/typescript.svg" width="19" height="19" alt="">&nbsp;TypeScript </kbd> <kbd><img src="assets/marks/sql.svg" width="19" height="19" alt="">&nbsp;SQL </kbd> <kbd><img src="assets/marks/bash.svg" width="19" height="19" alt="">&nbsp;Bash </kbd>
@@ -68,6 +70,8 @@ A Flask app for timed speaking practice. Users research a topic, submit a record
 <kbd><img src="assets/marks/sqlite.svg" width="19" height="19" alt="">&nbsp;SQLite </kbd> <kbd><img src="assets/marks/postgresql.svg" width="19" height="19" alt="">&nbsp;PostgreSQL </kbd> <kbd><img src="assets/marks/mysql.svg" width="19" height="19" alt="">&nbsp;MySQL </kbd> <kbd><img src="assets/marks/mongodb.svg" width="19" height="19" alt="">&nbsp;MongoDB </kbd>
 
 ---
+
+<img src="assets/folio/thought-mark.svg" width="18" height="18" alt=""> **Today · Master Yogesh’s thoughts**
 
 <!-- daily -->
 > *“A galaxy is a lot of small decisions about where to fall.”*
