@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="176" height="30" viewBox="0 0 176 30">
-<title>NSEC KOLKATA</title>
-<rect x=".5" y=".5" width="175" height="29" rx="7" fill="#10191f" stroke="#34454d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="30" viewBox="0 0 324 30">
+<title>NSEC KOLKATA · CS &amp; IT · Year 2</title>
+<rect x=".5" y=".5" width="323" height="29" rx="7" fill="#10191f" stroke="#34454d"/>
 <g font-family="Arial,sans-serif" font-weight="bold" font-size="15" letter-spacing="1.4">
 <text x="12" y="20.5" fill="#ff6669">NSEC</text>
 <path d="M70 7v16" stroke="#536067"/>
 <text x="81" y="20.5" fill="#e0e9e9">KOLKATA</text>
+<path d="M176 7v16" stroke="#536067"/>
+<text x="190" y="20.5" font-size="14.5" letter-spacing=".1" font-weight="500" fill="#cfdbde">CS &amp; IT  ·  Year 2</text>
 </g></svg>

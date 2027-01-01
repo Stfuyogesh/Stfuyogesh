@@ -1,0 +1,365 @@
+A galaxy is a lot of small decisions about where to fall.
+A campus map rarely marks the best place to think.
+The smallest star on a chart might ruin your sense of scale.
+The compiler has no interest in how late I stayed up.
+The machine will happily automate a misunderstanding.
+A graph is a way to make relationships visible.
+A good lab partner notices the cable you forgot to plug in.
+A noisy objective rewards the patience to measure twice.
+A blank page has more possible endings than a finished library.
+An approximation should come with a sense of distance.
+The racing line gets crowded when everyone has the same idea.
+A fluent answer still owes you evidence.
+You can win an argument and lose a useful source of criticism.
+A crowded train has a precise geometry of elbows.
+Keep the failed run. It may know something.
+A unit conversion can humble a beautiful calculation.
+An honest benchmark gives every method the same clock.
+A quick fix deserves a slow read.
+Gravity writes in curves.
+One year gives a daily experiment 365 chances to surprise you.
+One page a day gives December a lot to read.
+The board looks different from the other chair.
+Busy weeks need smaller commitments.
+An average commute never misses a train.
+Confidence comes back one clean corner at a time.
+A light-year sounds shorter before you try walking one.
+An elegant solution often starts with a change of notation.
+The diagonal of a square has been causing trouble for centuries.
+A strong opinion should know the way to the exit.
+A beautiful graph deserves an inconvenient question.
+A useful evaluation includes the questions people actually ask.
+Exam week gives every chair a new opinion about comfort.
+A careful listener hears where the story changes tense.
+Even a perfect mirror needs something worth pointing at.
+A break taken on purpose feels different from a lost evening.
+The threat you ignore gets a free move.
+The first token has a lot of influence for such a small thing.
+A single spare tempo can buy an entire endgame.
+The first thing I want from a theory is a way to catch it being wrong.
+The stars we connect never agreed on a picture.
+A tenth of a second gets very large in a close race.
+The prettiest sacrifice still needs an exit plan.
+Record the conditions while the experiment still remembers them.
+A long commute can be a short course in observation.
+You learn a great deal by letting someone finish.
+Leave the next step where you can find it.
+A station clock belongs to a thousand separate stories.
+A matrix can move a thousand points with one idea.
+A larger dataset can preserve a mistake in greater detail.
+A name remembered can rescue an awkward room.
+The first page of a new notebook is unnecessarily intimidating.
+The hour after a mistake is still yours.
+A clean diff makes disagreement easier.
+The strongest paragraph in a paper may begin with “We expected otherwise.”
+A tyre remembers every unnecessary slide.
+In a race, the stopwatch gets the last word.
+Training ends when the questions about generalisation begin.
+Curiosity is what happens when the answer raises its hand.
+Write the error message for the version of you running late.
+One extra dimension can untangle a crowded drawing.
+The best move in analysis costs no time on the clock.
+A fair race counts every visit to the objective function.
+You can learn a lot about a system by taking one part away.
+A small model makes every wasted parameter feel personal.
+A useful critic brings a pencil.
+The best plans leave an empty square on the calendar.
+The best point so far is a temporary address.
+The night sky is a photograph taken at a thousand different times.
+One open tab can be a surprisingly ambitious plan.
+A good teacher knows when to hand back the chalk.
+The hardest part of a benchmark is giving your rival a fair start.
+Inspect a prediction before celebrating a percentage.
+A graph with no scale asks for too much trust.
+One more dependency means one more stranger with a release schedule.
+A second valley is easy to miss from a comfortable first one.
+A bug that repeats itself is halfway to an explanation.
+The Moon keeps a calendar on its face.
+A prediction is a promise with a date attached.
+The last bench offers an excellent view of everyone’s attention.
+The easiest hour to waste is the one reserved for getting ready.
+The safety car makes a historian of every strategist.
+A podium photograph leaves most of the team outside the frame.
+A good classroom follows you home.
+A small promise kept daily becomes evidence you can trust yourself.
+Every label contains a human decision.
+A flat curve can mean peace or paralysis.
+A map of the sky is also a record of human imagination.
+A progress bar owes the user an honest estimate.
+Speak slowly enough to notice when you disagree with yourself.
+Every extra parameter is another question for the experimenter.
+In chess, the quiet move is the one that makes the next ten loud.
+A thousand runs cannot fix an unfair comparison.
+The odd result in the corner of the plot might be the whole story.
+Zero is a surprisingly busy boundary.
+A minus sign can reverse an entire argument.
+The pawn that survives the whole board gets to change the rules.
+The seasons are a long argument for taking angles seriously.
+Every crater is an event with a permanent address.
+The most persuasive sentence may be the one you leave out.
+A calendar is a record of what won the argument.
+A pause gives a difficult idea somewhere to land.
+The library is full of people quietly attempting different futures.
+A guess becomes useful when you write down what would change it.
+A quiet radio can mean a very busy cockpit.
+A queen can do almost anything except be in two places.
+A gracious winner leaves the door open for a rematch.
+A rook can spend half a game waiting for a door.
+An experiment is cheaper than a month of polite speculation.
+A good question gives the other person room to surprise you.
+A training curve is a diary of adjustments.
+A proof earns its elegance one justified step at a time.
+The first five minutes are allowed to be clumsy.
+An open file is a road that both rooks can use.
+A single point of light can keep generations busy.
+Even starlight has a commute.
+A notebook should let a stranger retrace the wrong turns.
+A notebook full of plans still needs a date.
+A good night’s sleep can be part of a debugging strategy.
+A clever strategy still has to fit through the pit lane.
+Sometimes a different coordinate system does half the work.
+An optimizer can spend its whole budget admiring the nearest hill.
+A habit should still fit on a bad day.
+The price of exploration is paid in guesses.
+A small population can agree too quickly.
+The back of a receipt is a respectable place to start a proof.
+A bishop can cross a board and still miss half the squares.
+One bad example can teach more than a page of accuracy scores.
+If the test needs luck, give it a seed.
+Keeping a promise to yourself rarely draws an audience.
+The bug was obvious once I stopped explaining why it was impossible.
+The first improvement is often the easiest one to find.
+A quiet voice still deserves a complete hearing.
+Every measurement brings its instrument along.
+Two identical lines may have very different futures.
+A vector knows the difference between speed and direction.
+A mirror shows the past approaching very quickly.
+A comet takes the scenic route home.
+A cheap pen can make a very expensive idea portable.
+Attention lets a distant word rejoin the conversation.
+A telescope is a time machine with one direction.
+A conclusion gets stronger when you know exactly where it fails.
+The gap behind you is somebody else’s opportunity.
+The sky gets bigger the longer you look.
+The hardest line to remove is one nobody remembers writing.
+Sometimes the best use of a fast computer is to slow a moment down.
+A new starting point can be more valuable than a longer run.
+The driver behind can borrow your slipstream.
+A city sounds different before the shutters go up.
+A story earns its ending in the details you almost skipped.
+A limit lets you talk precisely about almost.
+A swarm needs enough disagreement to keep searching.
+A group project reveals who reads the instructions.
+Choosing the easiest opponent says plenty about the experiment.
+A tempting capture deserves a second calculation.
+A small desk can hold a very large question.
+The tail of a comet tells you where the Sun is.
+A good simulation makes its assumptions easy to find.
+A few carefully chosen examples can expose an expensive blind spot.
+A shortcut through the search space can skip the answer.
+The last bus gives every evening a deadline.
+A finished page gives tomorrow something to edit.
+An empty inbox can coexist with an untouched ambition.
+A good experiment gives your favourite idea a fair chance to lose.
+A fair comparison starts before either program runs.
+The Earth turns quietly enough for us to blame the sky.
+A random walk can draw a very convincing trend.
+An equation is a sentence with very strict grammar.
+A chessboard has sixty-four squares and no hiding place for an excuse.
+A tangent tells a local truth.
+To measure a mountain, first agree on sea level.
+Put the units where the numbers live.
+A promise is the future borrowing your reputation.
+Each telescope lends the eye a different kind of patience.
+A student budget gives every purchase a rival.
+Time spent naming a variable is paid back in rereads.
+Grip is a budget you spend with both feet and both hands.
+The undo button is a quiet vote for experimentation.
+The first person to ask for clarification often speaks for the room.
+One uninterrupted morning can change the direction of a month.
+A search boundary is a theory about where the answer lives.
+A stopwatch is a terrible witness to the hours of practice.
+A faster engine cannot choose a better line.
+One semester is long enough to become a beginner several times.
+Before averaging the runs, look at their individual journeys.
+A mean can hide two very different crowds.
+The easiest pattern to learn may be an accident of the dataset.
+The hardest example in the room deserves a name.
+A difficult chapter deserves a second morning.
+A negative result can save someone a semester.
+A noisy score makes a difficult compass.
+The cheapest place to catch a mistake is a three-line example.
+The walk back from class is where half the lecture settles.
+The best thing about a library card is the number of possible detours.
+Clear air is invisible until you lose it.
+The work gets easier to resume when you stop at a clear question.
+An empty list is a perfectly reasonable customer.
+A finding grows up when another lab meets it.
+A joke can open a door that a lecture would lock.
+An audience remembers the example that felt like their own life.
+Every conclusion should leave room for a better instrument.
+The most revealing part of a debate is what both sides assume.
+A claim should fit inside the evidence that supports it.
+A solved exercise makes a poor substitute for a fresh one.
+A short list makes every item harder to hide from.
+A surprising improvement deserves a run with one change removed.
+The fastest lap rarely tells you who managed the tyres best.
+A profiler can end a very confident afternoon.
+Leave a little time for the experiment that makes no sense yet.
+The room gets smarter when uncertainty is safe to admit.
+The error bars have a story of their own.
+Somewhere, tonight’s sunrise is already old news.
+The hardest part of counting is deciding what counts twice.
+A rare class can be the whole reason for building the model.
+Small effects demand large amounts of honesty.
+A sample of one can start a question.
+The cost of a distraction includes finding your way back.
+A careful search keeps a record of the places it abandoned.
+The safest square today may be tomorrow’s trap.
+The last light of day gets the longest shadows.
+A benchmark can become homework if you practise it too often.
+The right word often arrives after the first draft leaves.
+One more measurement buys a little less uncertainty.
+The rain makes a mirror of every impatient street.
+The definition of success belongs at the beginning of the notebook.
+The most useful lecture notes have questions in the margins.
+A difficult week deserves a simpler checklist.
+A function name is a promise to the next reader.
+The clock is the only piece you move on every turn.
+A draw can be the most ambitious result left.
+An old idea can look different after a year of better questions.
+The answer to a probability question often hides in the word “given.”
+A timeout is a decision about patience.
+A surprising answer is an invitation to inspect the question.
+A clear limitation gives the next researcher a starting point.
+The work you avoid keeps charging rent in your attention.
+Every interruption risks answering the wrong sentence.
+The pit wall has to make decisions before the replay exists.
+A knight on the rim has fewer people to talk to.
+Every default answers a question somebody skipped.
+A cloud can hide a continent from a satellite.
+The weather forecast has never had to drive on slicks.
+Disagreement is cheaper while the design is still on paper.
+Repetition turns a lucky afternoon into something you can discuss.
+A driver feels the mistake before the telemetry explains it.
+Precision in the last decimal cannot rescue the first assumption.
+An eclipse is a lesson in being precisely on time.
+A model that sees the answer early will look unusually gifted.
+A useful comment explains the strange decision that survived review.
+Space gives even the fastest messenger a past.
+A batch size is also a negotiation with memory.
+A missing comma has excellent job security.
+A blunder is easier to study after the rating stops hurting.
+The first user of a script is often its last debugger.
+A counterexample travels lighter than a theory.
+Look at what the model gets wrong twice.
+A dark room can teach your eyes a new vocabulary.
+A quiet afternoon is a resource worth defending.
+The sky above a city begins where the streetlights surrender.
+A little noise is enough to make a confident prediction interesting.
+A cup of tea can turn a corridor into a conference room.
+The horizon moves every time you earn a better view.
+The opening book ends exactly where your responsibility begins.
+Every cache has a small philosophy of forgetting.
+Write the test while you still remember what surprised you.
+A good example is documentation that can fail a test.
+The best baseline is often embarrassingly simple.
+The smallest working version is where the real questions start.
+A readable loop is a gift to a tired mind.
+A confident model still needs a way to say “I don’t know.”
+A night train turns every window into a moving planetarium.
+The last lap still has a first corner.
+A hostel kettle has attended more study sessions than most textbooks.
+A shared room teaches the fine art of choosing a desk lamp.
+The hardest comparison is often with yesterday’s simpler version.
+A closed position rewards a long memory.
+A long proof needs landmarks.
+A compliment means more when it names the effort.
+A borrowed book carries two conversations in its margins.
+The best setup on Friday may be an awkward companion on Sunday.
+A pit stop is choreography measured in hundredths.
+Some of the best research begins with a result that refuses to repeat.
+Every shortcut across a kerb has a suspension cost.
+A deadline makes every optional feature introduce itself.
+A small triangle can measure a very large world.
+An apology improves when the explanation gets shorter.
+The validation set has heard enough when you know it by heart.
+The last known working version deserves a name.
+The denominator deserves a moment of suspicion.
+Rain turns a familiar circuit into a fresh examination.
+A local optimum looks convincing from the bottom of its valley.
+The last entry in a notebook should leave a question for the next one.
+A clever update rule deserves a simple explanation.
+The part you keep postponing may be the entire project.
+A shadow is a rough sketch of the light source.
+An empty patch of sky is a question about exposure time.
+Every exchange rewrites the job description of the remaining pieces.
+Some infinities take longer to explain than others.
+It takes courage to publish the figure that changed your mind.
+A tram window gives the city time to introduce itself.
+The first honest hour of work is often spent clearing the desk.
+Tomorrow begins with whatever you leave ready tonight.
+A derivative asks what happens just down the road.
+Sometimes the only way to defend a pawn is to let it go.
+A small model leaves room to see the gears turn.
+An algorithm’s name tells you very little about its behaviour.
+A clean result deserves a messy stress test.
+The next word depends on which words were allowed into the room.
+An integral collects what the eye is tempted to ignore.
+The move you feared may be the one your opponent missed.
+A good interface saves a conversation on every call.
+Even a losing position contains a problem worth solving.
+A knight can change the geometry of a crowded room.
+A circle has a remarkably efficient memory for distance.
+Before giving check, decide where you want the king to go.
+A model learns from the examples we remembered to collect.
+Every shortcut in a simulation owes you an error estimate.
+A compass would make a poor judge of distance.
+A correction lands better when it has somewhere useful to go.
+The chequered flag settles the order and starts the analysis.
+Before trusting a result, try to make it disappear.
+A good dataset needs a biography.
+A pawn move signs in permanent ink.
+An orbit is a fall with excellent timing.
+The sea keeps an appointment with a distant moon.
+A loss function gives the machine its definition of regret.
+One clean exit can improve an entire straight.
+The first draft of every simulation is a universe with very strange laws.
+The best question in a code review is often “What happens at zero?”
+A circuit diagram is a schedule for changing probabilities.
+A model can memorise an exception and miss the rule.
+I like a universe that rewards a second look.
+A precise question can save both people an hour.
+An early lead can vanish when the budget doubles.
+The task looks smaller once it has a first verb.
+A good diagram lets the algebra breathe.
+Kolkata teaches patience in units of traffic signals.
+A log line should remember what you’ll forget by morning.
+An embedding is an invitation to ask what became neighbours.
+A simulation lets you ask the same universe two different questions.
+The best time to plan the next session is before closing this one.
+The centre is expensive real estate.
+A good endgame begins with counting.
+The shortest route to a better answer is sometimes a better listener.
+A single shot gives a quantum experiment one possible ending.
+An outlier earns an investigation before it earns deletion.
+A patient reply can change the temperature of a room.
+The smallest failing input is a bug’s forwarding address.
+A useful routine survives an ordinary Tuesday.
+A tiny change in scale can reveal a different pattern.
+A faster GPU shortens the wait for an awkward discovery.
+The universe has never had to render itself at sixty frames a second.
+The best result in a table should survive a change of seed.
+The control group deserves as much care as the headline.
+The first lap is an expensive place to prove a point.
+A tiny network makes a fine classroom.
+One good lens can make an entire century look again.
+A race engineer listens for trouble in a language of numbers.
+A clear explanation leaves someone else able to explain it.
+Check the opponent’s idea before admiring your own.
+The finish line makes a very poor braking marker.
+A late braking point can send an invoice to the next corner.
+Symmetry is a good place to start looking for shortcuts.
+A king learns to travel when the queens leave.
+A passed pawn makes the far side of the board feel close.
+My favourite optimisation is deleting a loop I never needed.
