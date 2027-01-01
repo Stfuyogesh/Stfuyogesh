@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280">
+<defs><radialGradient id="halo"><stop stop-color="#8d5df5" stop-opacity=".38"/><stop offset="1" stop-color="#120e27" stop-opacity="0"/></radialGradient>
+<radialGradient id="star"><stop stop-color="white"/><stop offset=".18" stop-color="#8affee"/><stop offset="1" stop-color="#26fddf" stop-opacity="0"/></radialGradient></defs>
+<rect width="960" height="280" rx="16" fill="#060b18"/><ellipse cx="480" cy="140" rx="480" ry="190" fill="url(#halo)"/>
+<path d="M15 146h.2M699 81h.2M365 64h.2M923 143h.2M508 79h.2M115 219h.2M853 128h.2M243 77h.2M190 96h.2M111 217h.2M512 226h.2M700 35h.2M516 48h.2M817 131h.2M454 128h.2M232 18h.2M36 263h.2M866 211h.2M546 207h.2M595 101h.2M364 82h.2M342 175h.2M353 28h.2M507 54h.2M437 97h.2M194 31h.2M932 152h.2M98 263h.2M418 190h.2M189 151h.2M941 62h.2M651 115h.2M423 202h.2M181 218h.2M765 39h.2M43 48h.2M608 110h.2M247 142h.2M500 41h.2M930 102h.2M730 81h.2M635 244h.2M449 125h.2M872 132h.2M924 95h.2M754 231h.2M706 154h.2M784 148h.2M301 101h.2M305 127h.2M542 178h.2M74 137h.2M439 17h.2M667 112h.2M431 249h.2M131 122h.2M287 118h.2M242 106h.2M676 249h.2M32 134h.2M779 148h.2M132 115h.2M135 218h.2M379 34h.2M571 99h.2M251 112h.2M307 169h.2M205 86h.2M935 64h.2M631 144h.2M745 47h.2M348 71h.2M293 57h.2M904 196h.2M563 144h.2M470 106h.2M288 112h.2M395 122h.2M314 103h.2M116 197h.2M396 18h.2M342 149h.2M193 233h.2M864 256h.2M754 73h.2M489 64h.2M825 218h.2M931 101h.2M599 184h.2M845 46h.2M647 264h.2M922 48h.2M358 25h.2M520 59h.2M485 54h.2M753 78h.2M216 99h.2M708 119h.2M905 159h.2M435 174h.2M887 138h.2M443 36h.2M716 53h.2M547 167h.2M335 112h.2M222 219h.2M463 177h.2M488 29h.2M601 184h.2M156 215h.2M213 27h.2M442 200h.2M911 149h.2M55 177h.2M370 140h.2M356 110h.2M802 227h.2M866 153h.2M64 198h.2M258 169h.2M37 132h.2M607 235h.2M328 236h.2M910 128h.2M462 237h.2M38 24h.2M462 152h.2M392 151h.2M633 161h.2M593 47h.2M735 216h.2M918 123h.2M97 126h.2M928 257h.2M391 98h.2M936 214h.2M363 92h.2M81 247h.2M599 246h.2M706 228h.2M151 134h.2M68 89h.2M248 122h.2M695 196h.2M240 122h.2M751 171h.2M474 215h.2M769 82h.2M215 180h.2M231 110h.2M240 171h.2M126 166h.2M360 46h.2M512 112h.2M381 248h.2M41 39h.2M261 189h.2M802 146h.2M22 213h.2M372 47h.2M161 112h.2M50 83h.2M651 65h.2M62 190h.2M721 39h.2M825 152h.2M486 207h.2M934 87h.2M694 87h.2M507 181h.2M215 115h.2M559 165h.2M268 185h.2M340 137h.2M485 100h.2M685 209h.2M831 124h.2M418 94h.2M149 125h.2M714 254h.2M785 172h.2M496 16h.2M887 152h.2M199 201h.2M352 127h.2M154 50h.2M311 247h.2M714 188h.2M693 100h.2M444 158h.2M614 70h.2M703 181h.2M191 60h.2M777 104h.2M805 250h.2M839 105h.2M322 82h.2M537 209h.2M766 227h.2M358 31h.2M203 97h.2M648 213h.2M595 208h.2M265 170h.2M774 22h.2M380 105h.2M834 162h.2M265 95h.2M914 198h.2M385 134h.2M132 32h.2M202 225h.2M715 93h.2M24 19h.2M217 82h.2M581 242h.2M400 127h.2M741 32h.2M908 73h.2M812 156h.2M200 24h.2M510 146h.2M475 51h.2M834 242h.2M718 213h.2M498 87h.2M220 32h.2M936 65h.2M869 235h.2M540 221h.2" stroke="white" opacity=".45" stroke-linecap="round" stroke-width="1.4"/><style>
+@media(prefers-reduced-motion:no-preference){
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes travel{0%,10%{transform:translateX(0)}80%,100%{transform:translateX(470px)}}
+.spin{animation:spin 12s linear infinite}.signal{animation:travel 6s ease-in-out infinite}}
+</style>
+<defs><radialGradient id="ball" cx=".26" cy=".23" r=".8"><stop stop-color="#4ccfc8"/><stop offset=".4" stop-color="#215979"/><stop offset=".82" stop-color="#141833"/><stop offset="1" stop-color="#6246ab"/></radialGradient></defs>
+<g transform="translate(162 140) rotate(-23)">
+<circle r="103" fill="url(#ball)" stroke="#9de7ff"/>
+<g fill="none" stroke="#c3ffff" opacity=".56">
+<ellipse rx="103" ry="32"/><ellipse rx="103" ry="65"/>
+<ellipse rx="39" ry="103"/><ellipse rx="76" ry="103"/>
+<path d="M0 -129V129M-130 0H130" stroke-dasharray="4 5"/></g>
+<g transform="scale(1 .31)"><g class="spin"><circle r="136" stroke="#abffed" fill="none" stroke-width="2"/><g transform="translate(136 0) scale(1 3.22)"><circle r="24" fill="url(#star)"/><circle r="6" fill="white"/></g></g></g>
+<path d="M0 0V-115l-6 13h12l-6 -13" fill="white" stroke="#fff" stroke-width="3"/></g>
+<g font-family="monospace" text-anchor="middle" fill="#ceecff"><text x="616" y="64" font-size="17" letter-spacing="4">QUANTUM CIRCUIT   /   01</text>
+<path d="M380 143H850" stroke="#95a4ca" stroke-width="2"/>
+<circle class="signal" cx="380" cy="143" r="23" fill="url(#star)"/>
+<g font-size="40"><text x="350" y="155">|0⟩</text><text x="881" y="155">?</text>
+<rect x="441" y="104" width="78" height="78" rx="12" fill="#101835" stroke="#7fffe5" stroke-width="2"/><text x="480" y="156">H</text><rect x="576" y="104" width="78" height="78" rx="12" fill="#101835" stroke="#c09bff" stroke-width="2"/><text x="615" y="156">Z</text><rect x="711" y="104" width="78" height="78" rx="12" fill="#101835" stroke="#7fffe5" stroke-width="2"/><text x="750" y="156">H</text></g>
+<text x="616" y="233" font-size="17" letter-spacing="3" fill="#83ffe0">PREDICT THE MEASUREMENT</text></g></svg>
