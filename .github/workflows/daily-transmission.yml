@@ -1,0 +1,72 @@
+name: Daily transmission
+on:
+  schedule:
+    - cron: '47 18 * * *' # 00:17 India
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rotate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Rotate the closing quote
+        run: |
+          python3 - <<'PY'
+          from datetime import date, datetime
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+
+          quotes = [
+              "A galaxy is a lot of small decisions about where to fall.",
+              "A good experiment gives your favourite idea a fair chance to lose.",
+              "The first draft of every simulation is a universe with very strange laws.",
+              "A telescope is a time machine with one direction.",
+              "Every shortcut in a simulation owes you an error estimate.",
+              "In chess, the quiet move is the one that makes the next ten loud.",
+              "A bug that repeats itself is halfway to an explanation.",
+              "Gravity writes in curves.",
+              "The best question in a code review is often “What happens at zero?”",
+              "The universe has never had to render itself at sixty frames a second.",
+              "An orbit is a fall with excellent timing.",
+              "The hardest part of a benchmark is giving your rival a fair start.",
+              "A blank page has more possible endings than a finished library.",
+              "Sometimes the best use of a fast computer is to slow a moment down.",
+              "A small model leaves room to see the gears turn.",
+              "The night sky is a photograph taken at a thousand different times.",
+              "A beautiful graph deserves an inconvenient question.",
+              "In a race, the stopwatch gets the last word.",
+              "Write the test while you still remember what surprised you.",
+              "The first thing I want from a theory is a way to catch it being wrong.",
+              "A little noise is enough to make a confident prediction interesting.",
+              "You can learn a lot about a system by taking one part away.",
+              "The pawn that survives the whole board gets to change the rules.",
+              "A simulation lets you ask the same universe two different questions.",
+              "The odd result in the corner of the plot might be the whole story.",
+              "A guess becomes useful when you write down what would change it.",
+              "Leave a little time for the experiment that makes no sense yet.",
+              "The smallest working version is where the real questions start.",
+              "Even a perfect mirror needs something worth pointing at.",
+              "A thousand runs cannot fix an unfair comparison.",
+              "Curiosity is what happens when the answer raises its hand.",
+          ]
+          today = datetime.now(ZoneInfo("Asia/Kolkata")).date()
+          index = (today - date(2027, 1, 1)).days % len(quotes)
+          path = Path("README.md")
+          text = path.read_text()
+          start, end = "<!-- daily -->", "<!-- /daily -->"
+          if text.count(start) != 1 or text.count(end) != 1:
+              raise ValueError("Check the daily quote markers")
+          before, rest = text.split(start)
+          _, after = rest.split(end)
+          path.write_text(f"{before}{start}\n> *“{quotes[index]}”*\n{end}{after}")
+          PY
+          git diff --quiet -- README.md && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          git commit -m 'Rotate daily profile quote'
+          git push origin HEAD:main
