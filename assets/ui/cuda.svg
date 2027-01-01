@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<title>CUDA</title>
+<defs>
+<linearGradient id="glass" x2=".3" y2="1"><stop stop-color="#b6ef87" stop-opacity=".38"/><stop offset=".52" stop-color="#b6ef87" stop-opacity=".06"/><stop offset="1" stop-color="#b6ef87" stop-opacity=".18"/></linearGradient>
+<linearGradient id="lip" x2=".65" y2="1"><stop stop-color="#ffffff" stop-opacity=".94"/><stop offset=".49" stop-color="#b6ef87" stop-opacity=".22"/><stop offset="1" stop-color="#b6ef87" stop-opacity=".7"/></linearGradient>
+</defs>
+<rect x="3" y="3" width="122" height="122" rx="32" fill="#101725" fill-opacity=".95"/>
+<rect x="3" y="3" width="122" height="122" rx="32" fill="url(#glass)" stroke="url(#lip)" stroke-width="2"/>
+<path d="M8 63V35Q8 8 36 8H92Q117 8 120 33Q95 54 8 63" fill="#fff" opacity=".095"/>
+<g transform="translate(34 18) scale(.46875)" fill="#f7f4e9"><g stroke="#b6ef87" stroke-width="6" fill="none" stroke-linecap="round"><rect x="7" y="22" width="114" height="77" rx="9"/><circle cx="50" cy="60" r="27"/><circle cx="50" cy="60" r="5"/><path d="M91 46h15m-15 14h15m-15 14h15M24 108h48m10 0h18M50 55l8-19M55 61l19 9M47 65l-9 17M45 58L26 49"/></g></g>
+<text x="64" y="105" text-anchor="middle" fill="#f3f5ff" font-size="18.5" font-family="Arial,sans-serif" font-weight="bold">CUDA</text></svg>

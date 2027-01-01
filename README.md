@@ -63,19 +63,38 @@ The interesting part is figuring out whether a new set of angles actually improv
 ## Toolkit
 
 **Languages**  
-I run optimizer benchmarks in Python and use JavaScript to bring simulations into the browser.
+I use Python for research and JavaScript for browser simulations like [Galaxy Collision](https://github.com/Stfuyogesh/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation).
 
-<img src="assets/ui/python.svg" width="94" alt="Python" title="Python · Benchmark optimization algorithms"> <img src="assets/ui/cpp.svg" width="94" alt="C++" title="C++ · Implement algorithms and data structures"> <img src="assets/ui/javascript.svg" width="94" alt="JavaScript" title="JavaScript · Animate browser simulations"> <img src="assets/ui/sql.svg" width="94" alt="SQL" title="SQL · Query and aggregate data"> <img src="assets/ui/bash.svg" width="94" alt="Bash" title="Bash · Run experiments from the shell">
+<img src="assets/ui/python.svg" width="86" alt="Python" title="Python · Benchmark optimization algorithms"> <img src="assets/ui/cpp.svg" width="86" alt="C++" title="C++ · Implement algorithms and data structures"> <img src="assets/ui/javascript.svg" width="86" alt="JavaScript" title="JavaScript · Animate browser simulations"> <img src="assets/ui/typescript.svg" width="86" alt="TypeScript" title="TypeScript · Type checking for JavaScript projects"> <img src="assets/ui/sql.svg" width="86" alt="SQL" title="SQL · Query and aggregate data"> <img src="assets/ui/bash.svg" width="86" alt="Bash" title="Bash · Run experiments from the shell">
 
-**Models and experiments**  
-I build attention heads in PyTorch, compare runs with NumPy and Pandas, and plot convergence curves with Matplotlib.
+**Web and APIs**  
+[Let Jesus Decide](https://github.com/Stfuyogesh/LETJESUSDECIDE) uses Flask for topic selection and speech feedback. [Bridge](https://github.com/Stfuyogesh/messy-to-action/blob/main/api/gemini.js) calls Gemini through a Node.js endpoint.
 
-<img src="assets/ui/pytorch.svg" width="94" alt="PyTorch" title="PyTorch · Build transformer models"> <img src="assets/ui/numpy.svg" width="94" alt="NumPy" title="NumPy · Compute with arrays"> <img src="assets/ui/pandas.svg" width="94" alt="Pandas" title="Pandas · Compare benchmark runs"> <img src="assets/ui/matplotlib.svg" width="94" alt="Matplotlib" title="Matplotlib · Plot convergence curves">
+<img src="assets/ui/html5.svg" width="86" alt="HTML5" title="HTML5 · Structure interactive pages"> <img src="assets/ui/css3.svg" width="86" alt="CSS3" title="CSS3 · Responsive layouts and animation"> <img src="assets/ui/react.svg" width="86" alt="React" title="React · Build reusable UI components"> <img src="assets/ui/nodejs.svg" width="86" alt="Node.js" title="Node.js · Run JavaScript on the server"> <img src="assets/ui/express.svg" width="86" alt="Express" title="Express · Route HTTP requests"> <img src="assets/ui/flask.svg" width="86" alt="Flask" title="Flask · Serve topics and pitch evaluations">
 
-**Development**  
-I use Linux for development, Git to track changes between experiments, and Docker to package environments.
+**AI and GPU computing**  
+I wrote the attention layers in [Tiny GPT](https://github.com/Stfuyogesh/Tiny-Shakshphere-Gpt/blob/main/model.py) by hand. The training script uses CUDA through PyTorch when a compatible GPU is available. In [UNDERTONE](https://github.com/Stfuyogesh/UNDERTONE/blob/main/step1_extract_confidence.py), I use Transformers to inspect model confidence.
 
-<img src="assets/ui/linux.svg" width="94" alt="Linux" title="Linux · Run development environments"> <img src="assets/ui/git.svg" width="94" alt="Git" title="Git · Track code and experiments"> <img src="assets/ui/docker.svg" width="94" alt="Docker" title="Docker · Package reproducible environments">
+<img src="assets/ui/pytorch.svg" width="86" alt="PyTorch" title="PyTorch · Build transformer models"> <img src="assets/ui/cuda.svg" width="86" alt="CUDA" title="CUDA · GPU acceleration through PyTorch"> <img src="assets/ui/huggingface.svg" width="86" alt="Hugging Face" title="Hugging Face · Load models and tokenizers with Transformers"> <img src="assets/ui/ollama.svg" width="86" alt="Ollama" title="Ollama · Run local language models">
+
+**Data and visualization**  
+I use NumPy for numerical experiments, Pandas to compare runs, and Matplotlib to plot how quickly optimizers converge.
+
+<img src="assets/ui/numpy.svg" width="86" alt="NumPy" title="NumPy · Compute with arrays"> <img src="assets/ui/pandas.svg" width="86" alt="Pandas" title="Pandas · Compare benchmark runs"> <img src="assets/ui/matplotlib.svg" width="86" alt="Matplotlib" title="Matplotlib · Plot convergence curves">
+
+**Databases and storage**  
+[CIvIC-SENSE](https://github.com/Stfuyogesh/CIvIC-SENSE/blob/main/app.js) uses Firestore for live updates and browser storage for local data.
+
+<img src="assets/ui/firebase.svg" width="86" alt="Firestore" title="Firestore · Store submissions and listen for updates">
+
+**On my learning list** · SQLite for local apps, PostgreSQL and MySQL for relational data, and MongoDB for documents.
+
+<img src="assets/ui/sqlite.svg" width="86" alt="SQLite" title="SQLite · Learning target · Embedded SQL databases"> <img src="assets/ui/postgresql.svg" width="86" alt="PostgreSQL" title="PostgreSQL · Learning target · Relational queries and indexes"> <img src="assets/ui/mysql.svg" width="86" alt="MySQL" title="MySQL · Learning target · Relational schemas and joins"> <img src="assets/ui/mongodb.svg" width="86" alt="MongoDB" title="MongoDB · Learning target · Document databases">
+
+**Development and automation**  
+GitHub Actions rotates this profile’s daily quote. [UNMASK](https://github.com/Stfuyogesh/UNMASK) is a Chrome extension built with Manifest V3.
+
+<img src="assets/ui/linux.svg" width="86" alt="Linux" title="Linux · Run development environments"> <img src="assets/ui/git.svg" width="86" alt="Git" title="Git · Track code and experiments"> <img src="assets/ui/docker.svg" width="86" alt="Docker" title="Docker · Package reproducible environments"> <img src="assets/ui/githubactions.svg" width="86" alt="Actions" title="Actions · GitHub Actions · Schedule the daily profile quote"> <img src="assets/ui/chrome.svg" width="86" alt="Chrome" title="Chrome · Develop browser extensions with Manifest V3">
 
 ## Arcade
 
