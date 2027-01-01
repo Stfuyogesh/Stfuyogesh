@@ -1,4 +1,4 @@
-![Yogesh Singh](assets/folio/header.svg)
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/folio/void-still.svg"><img width="100%" src="assets/folio/void.svg" alt="Yogesh Singh · Optimization and machine learning"></picture>
 
 I’m a second-year Computer Science and IT student at Netaji Subhash Engineering College in Kolkata. I study how optimization algorithms behave when computation is limited and measurements are noisy.
 
@@ -43,25 +43,26 @@ A Flask app for timed speaking practice. Users research a topic, submit a record
 
 ## Technical toolkit
 
-<img src="assets/folio/languages.svg" width="17" height="17" alt=""> **Languages**  
-Python, C++, JavaScript, TypeScript, SQL, Bash
+**Languages**  
+<kbd><img src="assets/marks/python.svg" width="19" height="19" alt="">&nbsp;Python </kbd> <kbd><img src="assets/marks/cpp.svg" width="19" height="19" alt="">&nbsp;C++ </kbd> <kbd><img src="assets/marks/javascript.svg" width="19" height="19" alt="">&nbsp;JavaScript </kbd> <kbd><img src="assets/marks/typescript.svg" width="19" height="19" alt="">&nbsp;TypeScript </kbd> <kbd><img src="assets/marks/sql.svg" width="19" height="19" alt="">&nbsp;SQL </kbd> <kbd><img src="assets/marks/bash.svg" width="19" height="19" alt="">&nbsp;Bash </kbd>
 
-<img src="assets/folio/compute.svg" width="17" height="17" alt=""> **Machine learning**  
-PyTorch with CUDA, Hugging Face Transformers, Ollama
+**Machine learning**  
+<kbd><img src="assets/marks/pytorch.svg" width="19" height="19" alt="">&nbsp;PyTorch </kbd> <kbd><img src="assets/marks/cuda.svg" width="19" height="19" alt="">&nbsp;CUDA&nbsp;via&nbsp;PyTorch </kbd> <kbd><img src="assets/marks/huggingface.svg" width="19" height="19" alt="">&nbsp;Hugging&nbsp;Face&nbsp;Transformers </kbd> <kbd><img src="assets/marks/ollama.svg" width="19" height="19" alt="">&nbsp;Ollama </kbd>
 
-<img src="assets/folio/data.svg" width="17" height="17" alt=""> **Data analysis**  
-NumPy, Pandas, Matplotlib
+**Data analysis**  
+<kbd><img src="assets/marks/numpy.svg" width="19" height="19" alt="">&nbsp;NumPy </kbd> <kbd><img src="assets/marks/pandas.svg" width="19" height="19" alt="">&nbsp;Pandas </kbd> <kbd><img src="assets/marks/matplotlib.svg" width="19" height="19" alt="">&nbsp;Matplotlib </kbd>
 
-<img src="assets/folio/web.svg" width="17" height="17" alt=""> **Web development**  
-Node.js, Express, Flask, React, HTML, CSS
+**Web development**  
+<kbd><img src="assets/marks/nodejs.svg" width="19" height="19" alt="">&nbsp;Node.js </kbd> <kbd><img src="assets/marks/express.svg" width="19" height="19" alt="">&nbsp;Express </kbd> <kbd><img src="assets/marks/flask.svg" width="19" height="19" alt="">&nbsp;Flask </kbd> <kbd><img src="assets/marks/react.svg" width="19" height="19" alt="">&nbsp;React </kbd> <kbd><img src="assets/marks/html5.svg" width="19" height="19" alt="">&nbsp;HTML </kbd> <kbd><img src="assets/marks/css3.svg" width="19" height="19" alt="">&nbsp;CSS </kbd>
 
-<img src="assets/folio/storage.svg" width="17" height="17" alt=""> **Storage**  
-Cloud Firestore, browser local storage
+**Storage**  
+<kbd><img src="assets/marks/firebase.svg" width="19" height="19" alt="">&nbsp;Firestore </kbd> <kbd><img src="assets/marks/storage.svg" width="19" height="19" alt="">&nbsp;Browser&nbsp;local&nbsp;storage </kbd>
 
-<img src="assets/folio/dev.svg" width="17" height="17" alt=""> **Development**  
-Linux, Git, Docker, GitHub Actions, Chrome extensions
+**Development**  
+<kbd><img src="assets/marks/linux.svg" width="19" height="19" alt="">&nbsp;Linux </kbd> <kbd><img src="assets/marks/git.svg" width="19" height="19" alt="">&nbsp;Git </kbd> <kbd><img src="assets/marks/docker.svg" width="19" height="19" alt="">&nbsp;Docker </kbd> <kbd><img src="assets/marks/githubactions.svg" width="19" height="19" alt="">&nbsp;GitHub&nbsp;Actions </kbd> <kbd><img src="assets/marks/chrome.svg" width="19" height="19" alt="">&nbsp;Chrome&nbsp;extensions </kbd>
 
-**Databases I’m exploring** · SQLite, PostgreSQL, MySQL and MongoDB
+**Databases I’m exploring**  
+<kbd><img src="assets/marks/sqlite.svg" width="19" height="19" alt="">&nbsp;SQLite </kbd> <kbd><img src="assets/marks/postgresql.svg" width="19" height="19" alt="">&nbsp;PostgreSQL </kbd> <kbd><img src="assets/marks/mysql.svg" width="19" height="19" alt="">&nbsp;MySQL </kbd> <kbd><img src="assets/marks/mongodb.svg" width="19" height="19" alt="">&nbsp;MongoDB </kbd>
 
 ---
 
