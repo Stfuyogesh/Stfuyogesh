@@ -2,7 +2,10 @@
 
 I’m a second-year Computer Science and IT student at Netaji Subhash Engineering College in Kolkata. I study how optimization algorithms behave when computation is limited and measurements are noisy.
 
-[Email](mailto:yogeshjhd@gmail.com) · [Repositories](https://github.com/Stfuyogesh?tab=repositories) · [Research](#research) · [Toolkit](#technical-toolkit)
+> **Contact me** · [Compose in Gmail ↗](https://mail.google.com/mail/?view=cm&fs=1&to=yogeshjhd%40gmail.com)  
+> [yogeshjhd@gmail.com](mailto:yogeshjhd@gmail.com)
+
+[Repositories](https://github.com/Stfuyogesh?tab=repositories) · [Research](#research) · [Toolkit](#technical-toolkit)
 
 ## Selected work
 
