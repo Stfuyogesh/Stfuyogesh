@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="36"><rect width="120" height="36" rx="18" fill="#102031"/><circle cx="18" cy="18" r="14" fill="#dfafff"/><text x="18" y="22" text-anchor="middle" fill="#071322" font-family="monospace" font-size="13" font-weight="bold">Pd</text><text x="40" y="23" font-family="Arial,sans-serif" font-weight="bold" font-size="15" fill="#eff5ff">Pandas</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<title>Pandas</title>
+<defs>
+<linearGradient id="glass" x2=".3" y2="1"><stop stop-color="#c7aaff" stop-opacity=".38"/><stop offset=".52" stop-color="#c7aaff" stop-opacity=".06"/><stop offset="1" stop-color="#c7aaff" stop-opacity=".18"/></linearGradient>
+<linearGradient id="lip" x2=".65" y2="1"><stop stop-color="#ffffff" stop-opacity=".94"/><stop offset=".49" stop-color="#c7aaff" stop-opacity=".22"/><stop offset="1" stop-color="#c7aaff" stop-opacity=".7"/></linearGradient>
+</defs>
+<rect x="3" y="3" width="122" height="122" rx="32" fill="#101725" fill-opacity=".95"/>
+<rect x="3" y="3" width="122" height="122" rx="32" fill="url(#glass)" stroke="url(#lip)" stroke-width="2"/>
+<path d="M8 63V35Q8 8 36 8H92Q117 8 120 33Q95 54 8 63" fill="#fff" opacity=".095"/>
+<g transform="translate(34 18) scale(.46875)" fill="#f7f4e9"><path fill="#d3c8fa" d="M46.236 7.567h13.99v29.047h-13.99Zm0 59.668h13.99V96.28h-13.99Z"/><path fill="#ffca00" d="M46.236 45.092h13.99v13.705h-13.99Z"/><path fill="#d3c8fa" d="M23.763 31.446h13.989V128h-13.99ZM68.245 91.2h13.99v29.046h-13.99Zm0-59.72h13.99v29.047h-13.99Z"/><path fill="#e70488" d="M68.245 69.011h13.99v13.705h-13.99Z"/><path fill="#d3c8fa" d="M90.248 0h13.99v96.554h-13.99Z"/></g>
+<text x="64" y="105" text-anchor="middle" fill="#f3f5ff" font-size="18.5" font-family="Arial,sans-serif" font-weight="bold">Pandas</text></svg>

@@ -1,4 +1,4 @@
-[![Yogesh Singh · CS & IT student in Kolkata · Open Galaxy Collision](assets/horizon-cover.svg)](https://stfuyogesh.github.io/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/)
+<a href="https://stfuyogesh.github.io/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/orbital-still.svg"><img width="100%" src="assets/orbital-weave.svg" alt="Yogesh Singh · Launch Galaxy Collision"></picture></a>
 
 <p align="center">
 <a href="#projects"><img src="assets/ui/projects.svg" height="34" alt="Projects"></a>
@@ -63,13 +63,19 @@ The interesting part is figuring out whether a new set of angles actually improv
 ## Toolkit
 
 **Languages**  
-<img src="assets/ui/python.svg" height="30" alt="Python"> <img src="assets/ui/cpp.svg" height="30" alt="C++"> <img src="assets/ui/javascript.svg" height="30" alt="JavaScript"> <img src="assets/ui/sql.svg" height="30" alt="SQL"> <img src="assets/ui/bash.svg" height="30" alt="Bash">
+I run optimizer benchmarks in Python and use JavaScript to bring simulations into the browser.
+
+<img src="assets/ui/python.svg" width="94" alt="Python" title="Python · Benchmark optimization algorithms"> <img src="assets/ui/cpp.svg" width="94" alt="C++" title="C++ · Implement algorithms and data structures"> <img src="assets/ui/javascript.svg" width="94" alt="JavaScript" title="JavaScript · Animate browser simulations"> <img src="assets/ui/sql.svg" width="94" alt="SQL" title="SQL · Query and aggregate data"> <img src="assets/ui/bash.svg" width="94" alt="Bash" title="Bash · Run experiments from the shell">
 
 **Models and experiments**  
-<img src="assets/ui/pytorch.svg" height="30" alt="PyTorch"> <img src="assets/ui/numpy.svg" height="30" alt="NumPy"> <img src="assets/ui/pandas.svg" height="30" alt="Pandas"> <img src="assets/ui/matplotlib.svg" height="30" alt="Matplotlib">
+I build attention heads in PyTorch, compare runs with NumPy and Pandas, and plot convergence curves with Matplotlib.
+
+<img src="assets/ui/pytorch.svg" width="94" alt="PyTorch" title="PyTorch · Build transformer models"> <img src="assets/ui/numpy.svg" width="94" alt="NumPy" title="NumPy · Compute with arrays"> <img src="assets/ui/pandas.svg" width="94" alt="Pandas" title="Pandas · Compare benchmark runs"> <img src="assets/ui/matplotlib.svg" width="94" alt="Matplotlib" title="Matplotlib · Plot convergence curves">
 
 **Development**  
-<img src="assets/ui/linux.svg" height="30" alt="Linux"> <img src="assets/ui/git.svg" height="30" alt="Git"> <img src="assets/ui/docker.svg" height="30" alt="Docker">
+I use Linux for development, Git to track changes between experiments, and Docker to package environments.
+
+<img src="assets/ui/linux.svg" width="94" alt="Linux" title="Linux · Run development environments"> <img src="assets/ui/git.svg" width="94" alt="Git" title="Git · Track code and experiments"> <img src="assets/ui/docker.svg" width="94" alt="Docker" title="Docker · Package reproducible environments">
 
 ## Arcade
 
