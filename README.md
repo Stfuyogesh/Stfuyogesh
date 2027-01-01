@@ -1,8 +1,77 @@
 [![Yogesh Singh · CS & IT student in Kolkata · Open Galaxy Collision](assets/horizon-cover.svg)](https://stfuyogesh.github.io/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/)
 
-I'm a CS & IT student in Kolkata. I build simulations and test optimization algorithms. My current question is simple. **If every algorithm gets the same number of guesses, which one gets closest?**
+<p align="center">
+<a href="#projects"><img src="assets/ui/projects.svg" height="34" alt="Projects"></a>
+<a href="#research"><img src="assets/ui/research.svg" height="34" alt="Research"></a>
+<a href="#arcade"><img src="assets/ui/arcade.svg" height="34" alt="Arcade"></a>
+<a href="#toolkit"><img src="assets/ui/tools.svg" height="34" alt="Toolkit"></a>
+<a href="#contact"><img src="assets/ui/contact.svg" height="34" alt="Contact"></a>
+</p>
 
-### Arcade
+![Yogesh Singh · CS and IT at NSEC, Kolkata · Swarm intelligence, chess, Formula 1 and cards](assets/ui/player.svg)
+
+I'm a second-year student at Netaji Subhash Engineering College. I like building things I can take apart. So far that includes a galaxy, a tiny language model, and most of my weekend plans.
+
+## Projects
+
+### Galaxy Collision
+
+**How much gravity can a browser handle?** I used Barnes–Hut to group distant stars together. Load 4,000 stars, turn on **Show tree boxes**, then switch to **Brute force** and watch the frame rate.
+
+<a href="https://stfuyogesh.github.io/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/"><img src="assets/ui/launch.svg" height="34" alt="Launch 3D"></a>
+<a href="https://github.com/Stfuyogesh/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/blob/main/script.js"><img src="assets/ui/source.svg" height="34" alt="Source"></a>
+
+### Tiny Shakespeare GPT
+
+I wrote the attention heads and transformer blocks in PyTorch to understand how a model predicts the next character in a play. Start with `class Head` to see how each character decides which earlier ones matter.
+
+<a href="https://github.com/Stfuyogesh/Tiny-Shakshphere-Gpt/blob/main/model.py"><img src="assets/ui/model.svg" height="34" alt="Read model.py"></a>
+
+### AeroSentinel
+
+Drone pilots check wind and rain before takeoff. What about solar activity? This prototype turns space weather data into a GPS risk estimate for drone flights in India.
+
+<a href="https://github.com/Stfuyogesh/Aerosentinel"><img src="assets/ui/gps.svg" height="34" alt="Explore GPS"></a>
+
+### Let Jesus Decide
+
+I built a website to tell me what to do when I'm bored. Apparently the first answer was “build a website.”
+
+<a href="https://github.com/Stfuyogesh/LETJESUSDECIDE"><img src="assets/ui/dice.svg" height="34" alt="Surprise me"></a>
+
+## Research
+
+**If every optimizer gets the same number of guesses, which one finds the best answer?**
+
+I'm comparing swarm algorithms with my professor. A lucky run can make a weak algorithm look brilliant, so I repeat each experiment with different random seeds.
+
+| Experiment | What I measure |
+| --- | --- |
+| 23 benchmark functions | How close each method gets in 15,000 evaluations |
+| 30 runs per method and function | How much the result changes with the starting conditions |
+| 8-qubit MaxCut simulation | How well an optimizer tunes four circuit angles with noisy measurements |
+
+<details>
+<summary><b>Why does the quantum experiment need 256 shots?</b></summary>
+
+One measurement gives me one possible split of the graph. I sample the circuit 256 times to estimate the average score for a set of angles. Even if the angles stay the same, the estimate can change.
+
+The interesting part is figuring out whether a new set of angles actually improved the score or just got lucky. The third arcade round lets you try the graph problem by hand.
+
+</details>
+
+## Toolkit
+
+**Languages**  
+<img src="assets/ui/python.svg" height="30" alt="Python"> <img src="assets/ui/cpp.svg" height="30" alt="C++"> <img src="assets/ui/javascript.svg" height="30" alt="JavaScript"> <img src="assets/ui/sql.svg" height="30" alt="SQL"> <img src="assets/ui/bash.svg" height="30" alt="Bash">
+
+**Models and experiments**  
+<img src="assets/ui/pytorch.svg" height="30" alt="PyTorch"> <img src="assets/ui/numpy.svg" height="30" alt="NumPy"> <img src="assets/ui/pandas.svg" height="30" alt="Pandas"> <img src="assets/ui/matplotlib.svg" height="30" alt="Matplotlib">
+
+**Development**  
+<img src="assets/ui/linux.svg" height="30" alt="Linux"> <img src="assets/ui/git.svg" height="30" alt="Git"> <img src="assets/ui/docker.svg" height="30" alt="Docker">
+
+## Arcade
 
 Open a cover to play. One point per correct first guess.
 
@@ -104,18 +173,64 @@ Four planets share five routes. Split the planets into two teams. You score the 
 
 </details>
 
-### Behind the code
+<p align="center">
+<a href="#chess"><img src="assets/ui/chess.svg" height="34" alt="Chess"></a>
+<a href="#formula-1"><img src="assets/ui/race.svg" height="34" alt="Formula 1"></a>
+</p>
 
-**[Galaxy Collision ↗](https://stfuyogesh.github.io/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/)**　[JavaScript](https://github.com/Stfuyogesh/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/blob/main/script.js)  
-How do you simulate 4,000 stars in a browser? Switch between Barnes–Hut and **Brute force** and watch the frame rate.
+### Chess
 
-**[Tiny Shakespeare GPT](https://github.com/Stfuyogesh/Tiny-Shakshphere-Gpt/blob/main/model.py)**　`PyTorch`  
-I built the attention heads from scratch to see how a model learns Shakespeare one character at a time.
+**White to move. Find mate in one.**
 
-**[AeroSentinel](https://github.com/Stfuyogesh/Aerosentinel)**　`GPS`  
-A prototype that uses space weather data to flag potential GPS problems before a drone flight.
+<p align="center"><img src="assets/chess.svg" width="344" alt="White queen on h5 and bishop on c4 face Black's king on e8 after 1 e4 e5 2 Bc4 Nc6 3 Qh5 Nf6"></p>
 
-[Email me](mailto:yogeshjhd@gmail.com)　 ·　 [Suggest an experiment](https://github.com/Stfuyogesh/Stfuyogesh/issues/new?title=Experiment%20idea)　 ·　 [I'm bored](https://github.com/Stfuyogesh/LETJESUSDECIDE)
+<details>
+<summary>Reveal the winning move</summary>
+
+**Qxf7#**. The bishop on c4 protects the queen on f7. The black king can't capture her, block the check, or escape. That's Scholar's Mate.
+
+</details>
+
+### Formula 1
+
+![Formula Yogesh · Ten laps left, eighteen seconds ahead](assets/ui/pit.svg)
+
+You're leading by **18 seconds** with 10 laps left. A pit stop costs 21 seconds. Fresh tyres will let you gain half a second per lap on the driver behind. They stay out. Assume you can pass without losing time.
+
+<details>
+<summary><b>Box now</b></summary>
+
+You rejoin 3 seconds behind, catch up in 6 laps and finish **2 seconds ahead**. That's a win, provided traffic doesn't eat your margin.
+
+</details>
+<details>
+<summary><b>Stay out</b></summary>
+
+You keep track position. We don't know how quickly your old tyres will fade, so this can also win. If you lose less than 1.8 seconds per lap on average, you stay ahead.
+
+</details>
+
+### Pick a card
+
+Choose one before opening the others.
+
+<table align="center"><tr>
+<td align="center" width="33%"><details><summary><img src="assets/card_back.svg" width="82" alt="Pick card 1"></summary><br><b>Ace of spades</b><br><a href="https://stfuyogesh.github.io/Galaxy-Collision-An-Interactive-3D-Barnes-Hut-Simulation/">Watch two galaxies collide</a></details></td>
+<td align="center" width="33%"><details><summary><img src="assets/card_back.svg" width="82" alt="Pick card 2"></summary><br><b>Queen of hearts</b><br><a href="https://github.com/Stfuyogesh/Tiny-Shakshphere-Gpt/blob/main/model.py">Read the mind of a tiny GPT</a></details></td>
+<td align="center" width="33%"><details><summary><img src="assets/card_back.svg" width="82" alt="Pick card 3"></summary><br><b>Joker</b><br><a href="https://github.com/Stfuyogesh/LETJESUSDECIDE">Leave it to chance</a></details></td>
+</tr></table>
+
+## Contact
+
+I'm up for hackathons, research collaborations and small experiments. If you have an idea, tell me what we could build in a weekend.
+
+<p align="center">
+<a href="mailto:yogeshjhd@gmail.com"><img src="assets/ui/mail.svg" height="34" alt="Email me"></a>
+<a href="https://github.com/Stfuyogesh/Stfuyogesh/issues/new?title=Guestbook%20%E2%80%94%20Hello"><img src="assets/ui/guest.svg" height="34" alt="Guestbook"></a>
+<a href="https://github.com/Stfuyogesh/Stfuyogesh/issues/new?title=Experiment%20idea"><img src="assets/ui/idea.svg" height="34" alt="Pitch an idea"></a>
+</p>
+
+*Guestbook entries and project ideas open as public GitHub issues. Use email for anything private.*
 
 ---
 
