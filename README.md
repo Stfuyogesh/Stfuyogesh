@@ -71,5 +71,5 @@ I’m studying how search algorithms behave when evaluations are limited. I’ll
 <img src="assets/folio/thought-mark.svg" width="18" height="18" align="absmiddle" alt=""> **Today · Master Yogesh’s thoughts**
 
 <!-- daily -->
-> *“A galaxy is a lot of small decisions about where to fall.”*
+> *“A campus map rarely marks the best place to think.”*
 <!-- /daily -->
